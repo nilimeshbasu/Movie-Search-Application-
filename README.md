@@ -1,16 +1,42 @@
-# React + Vite
+# Cineflix — Movie Search Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Netflix-inspired React + Vite movie and series search web application powered by the **OMDb API**, featuring debounced search, pagination, full movie details with ratings breakdown, and `localStorage`-backed favorites (**My List**).
 
-Currently, two official plugins are available:
+**Live Demo:** https://moviesearchapplication.vercel.app/  
+**Repository:** https://github.com/nilimeshbasu/Movie-Search-Application-
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Debounced Movie Search & Filtering:** Search titles with request debouncing and filter by format (`movie`, `series`, `episode`) or release year.
+- **Pagination:** Navigate cleanly across multi-page OMDb search results.
+- **Movie Details & Ratings:** View full plot, runtime, genre, director, cast, IMDb rating, and source rating breakdowns.
+- **Favorites (`My List`):** Add or remove favorite titles and persist selections in `localStorage`.
+- **Netflix-Inspired Dark UI:** Sticky navigation bar, featured match hero banner, hoverable poster grid, and detail modal.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- **Frontend:** React, JavaScript (ES6+), CSS3
+- **Build Tool:** Vite
+- **API:** OMDb REST API (`https://www.omdbapi.com/`)
+- **Storage:** Browser `localStorage`
+- **Deployment:** Vercel
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v18 or higher recommended)
+- npm
+
+### Installation & Local Development
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/nilimeshbasu/Movie-Search-Application-.git](https://github.com/nilimeshbasu/Movie-Search-Application-.git)
+   cd Movie-Search-Application-
